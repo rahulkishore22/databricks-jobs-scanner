@@ -128,6 +128,35 @@ Feel free to modify and extend this script to suit your needs. Possible improvem
 - Adding retry logic for rate limiting
 - Supporting different cloud providers (AWS, Azure, GCP)
 
+## Pushing to GitHub
+
+To push this project to your GitHub repository:
+
+### Method 1: Using GitHub CLI (Recommended)
+
+1. Install GitHub CLI from [cli.github.com](https://cli.github.com/)
+2. Authenticate with GitHub:
+   ```bash
+   gh auth login
+   ```
+3. Run the push script:
+   ```bash
+   cd databricks-jobs-scanner
+   ./push_to_github.sh
+   ```
+
+### Method 2: Manual Process
+
+1. Create a new repository on GitHub.com
+2. Remove the existing remote and add your new repository:
+   ```bash
+   cd databricks-jobs-scanner
+   git remote remove origin
+   git remote add origin https://github.com/your-username/databricks-jobs-scanner.git
+   git branch -M main
+   git push -u origin main
+   ```
+
 ## License
 
 This script is provided "as is" without warranty of any kind. Use at your own risk.
